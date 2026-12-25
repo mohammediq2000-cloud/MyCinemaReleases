@@ -16,7 +16,7 @@ p{color:#94A3B8;font-size:14px;line-height:1.6}
 <body>
 <div class="card">
 <h2>🎬 MyCinema Pro</h2>
-<p>اختر فتح العمل في التطبيق أو تحميل التطبيق مباشرةً:</p>
+<p>إذا كان التطبيق مثبتاً لديك اضغط فتح العمل، أو حمّل التطبيق:</p>
 <a id="appBtn" class="btn" href="#">▶️ فتح العمل في التطبيق</a>
 <a id="dlBtn" class="btn sec" href="#">⬇️ تحميل التطبيق لمن لا يملكه (APK)</a>
 </div>
@@ -25,12 +25,9 @@ const p = new URLSearchParams(location.search);
 const id = encodeURIComponent(p.get("id") || "");
 const plat = encodeURIComponent(p.get("plat") || "cinema");
 const apkUrl = "https://github.com" + "/mohammediq2000-cloud/MyCinemaReleases/releases/latest/download/MyCinema_Pure_v5.7.apk";
-const intentUrl = "intent://work?id=" + id + "&plat=" + plat + "#Intent;scheme=mycinema;package=com.tikriti.mycinema;S.browser_fallback_url=" + encodeURIComponent(apkUrl) + ";end";
-document.getElementById("appBtn").href = intentUrl;
+const deepUrl = "mycinema://work?id=" + id + "&plat=" + plat;
+document.getElementById("appBtn").href = deepUrl;
 document.getElementById("dlBtn").href = apkUrl;
-if (/Android/i.test(navigator.userAgent)) {
-  setTimeout(() => { window.location.href = intentUrl; }, 300);
-}
 </script>
 </body>
 </html>
