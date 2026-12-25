@@ -24,18 +24,16 @@ p{color:#94A3B8;font-size:14px;line-height:1.6}
 const p = new URLSearchParams(location.search);
 const id = encodeURIComponent(p.get("id") || "");
 const plat = encodeURIComponent(p.get("plat") || "cinema");
-const verUrl = "https://raw." + "https://githubusercontent.com" + Date.now();
 const deepUrl = "mycinema://work?id=" + id + "&plat=" + plat;
 document.getElementById("appBtn").href = deepUrl;
 
-fetch(verUrl).then(r => r.json()).then(d => {
-  const apk = d.apk_url;
-  document.getElementById("dlBtn").href = apk;
+fetch("./version.json?t=" + Date.now()).then(r => r.json()).then(d => {
+  document.getElementById("dlBtn").href = d.apk_url;
   window.location.href = deepUrl;
   setTimeout(() => {
     if (!document.hidden) {
       document.getElementById("st").innerText = "التطبيق غير مثبت، جاري بدء التحميل المباشر...";
-      window.location.href = apk;
+      window.location.href = d.apk_url;
     }
   }, 1500);
 });
