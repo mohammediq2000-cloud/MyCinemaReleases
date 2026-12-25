@@ -24,7 +24,7 @@ p{color:#94A3B8;font-size:14px;line-height:1.6}
 const p = new URLSearchParams(location.search);
 const id = encodeURIComponent(p.get("id") || "");
 const plat = encodeURIComponent(p.get("plat") || "cinema");
-const apkUrl = "https://github.com" + "/mohammediq2000-cloud/MyCinemaReleases/releases/latest/download/MyCinema_Pure.apk";
+const apkUrl = "https://github.com" + "/mohammediq2000-cloud/MyCinemaReleases/releases/latest/download/MyCinema_Pure_v5.7.apk";
 const intentUrl = "intent://work?id=" + id + "&plat=" + plat + "#Intent;scheme=mycinema;package=com.tikriti.mycinema;S.browser_fallback_url=" + encodeURIComponent(apkUrl) + ";end";
 document.getElementById("appBtn").href = intentUrl;
 document.getElementById("dlBtn").href = apkUrl;
