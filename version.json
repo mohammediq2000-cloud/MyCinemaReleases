@@ -1,1 +1,7 @@
-{"version_code":56,"apk_url":"https://github.com/mohammediq2000-cloud/MyCinemaReleases/releases/download/v5.6/MyCinema_Pure_v5.6.apk","version_name":"5.6","notes":"Site \u0026 Live TV dual menu - Poster sharing restored - Direct APK download"}
+{
+    "force_update":  false,
+    "release_notes":  "• إضافة قائمة الموقع الرسمي + البث المباشر والأكواد الـ 6\n• استعادة مشاركة البوستر مع التحميل المباشر للتطبيق\n• دعم البصمة للوحة المطور وتبسيط الخروج",
+    "version_code":  56,
+    "apk_url":  "https://github.com/mohammediq2000-cloud/MyCinemaReleases/releases/download/v5.6/MyCinema_Pure_v5.6.apk",
+    "version_name":  "5.6"
+}
